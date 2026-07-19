@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hriday Mulchandani — Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container navbar-content">
+            <a href="#home" class="logo-link">Hriday Mulchandani</a>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li>
+                        <a class="nav-link" href="#home" data-section="home">
+                            <span class="default-text">/home</span>
+                            <span class="hover-text">->home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#about" data-section="about">
+                            <span class="default-text">/about</span>
+                            <span class="hover-text">->about</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#experience" data-section="experience">
+                            <span class="default-text">/experience</span>
+                            <span class="hover-text">->experience</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#skills" data-section="skills">
+                            <span class="default-text">/skills</span>
+                            <span class="hover-text">->skills</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#projects" data-section="projects">
+                            <span class="default-text">/projects</span>
+                            <span class="hover-text">->projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#certifications" data-section="certifications">
+                            <span class="default-text">/certifications</span>
+                            <span class="hover-text">->certifications</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#contact" data-section="contact">
+                            <span class="default-text">/contact</span>
+                            <span class="hover-text">->contact</span>
+                        </a>
+                    </li>
+                </ul>
+                <button class="menu-toggle" aria-label="Open menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay"></div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav-menu">
+        <div class="close-btn" aria-label="Close menu"><i class="fas fa-times"></i></div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link" data-section="home">/home</a></li>
+            <li><a href="#about" class="mobile-nav-link" data-section="about">/about</a></li>
+            <li><a href="#experience" class="mobile-nav-link" data-section="experience">/experience</a></li>
+            <li><a href="#skills" class="mobile-nav-link" data-section="skills">/skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link" data-section="projects">/projects</a></li>
+            <li><a href="#certifications" class="mobile-nav-link" data-section="certifications">/certifications</a></li>
+            <li><a href="#contact" class="mobile-nav-link" data-section="contact">/contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- ======================== HOME ======================== -->
+        <section id="home" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hi, I'm</p>
+                    <h1 class="hero-name">Hriday Mulchandani</h1>
+                    <div class="hero-role">
+                        <span id="role-typing-text"></span><span class="cursor">|</span>
+                    </div>
+                    <p class="hero-tagline">
+                        I think in systems. Serverless architecture, distributed design, cloud-native infrastructure —
+                        how the pieces connect and where the tradeoffs are.
+                        Backend engineer, comfortable across stacks.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="https://drive.google.com/file/d/1kpxbxsn9M25ztfBWH-MTApF34I_a3pjP/view?usp=share_link"
+                           target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            View Resume <i class="fas fa-external-link-alt"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-frame">
+                        <img src="assets/images/profile-image.jpeg" alt="Hriday Mulchandani" class="profile-pic">
+                        <span class="frame-corner frame-tl"></span>
+                        <span class="frame-corner frame-tr"></span>
+                        <span class="frame-corner frame-bl"></span>
+                        <span class="frame-corner frame-br"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== ABOUT ======================== -->
+        <section id="about" class="about-section common-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content-grid">
+                    <div class="about-card journey-card">
+                        <h3 class="card-title">My Journey</h3>
+                        <p>
+                            Hey, I'm Hriday Mulchandani. I'm a backend developer at heart, with cloud as my main focus.
+                            I care about how systems scale, stay reliable under load, and hold up once they leave the
+                            whiteboard and hit production.
+                        </p>
+                        <p>
+                            I build backend systems using Java and Spring Boot, design REST APIs following OpenAPI specs,
+                            and architect cloud-native solutions on AWS. I'm also a Certified Cloud Practitioner, with
+                            hands-on experience taking these ideas from design to deployment.
+                        </p>
+                        <p>
+                            Most recently, I put this into practice during my internship at Quicko (backed by Zerodha),
+                            working on serverless pipelines end-to-end in an agile setup with daily standups and Kanban boards.
+                        </p>
+                        <p>
+                            I like solving DSA problems because good backend systems are really just good decisions about
+                            data and structure at scale. I've also been active in the hackathon circuit, 5+ so far and
+                            counting, each one a different problem, a different kind of pressure.
+                        </p>
+                    </div>
+                    <div class="about-right-column">
+                        <div class="about-card education-card">
+                            <h3 class="card-title">Education</h3>
+                            <div class="education-item">
+                                <a href="https://www.google.com/search?q=Pandit+Deendayal+Energy+University"
+                                   target="_blank" rel="noopener noreferrer" class="education-college">
+                                    Pandit Deendayal Energy University
+                                </a>
+                                <p>B.Tech in Computer Engineering</p>
+                                <p class="education-detail">
+                                    <span class="detail-label">CGPA</span>
+                                    <span class="detail-value">9.3 / 10</span>
+                                </p>
+                                <p class="education-detail">
+                                    <span class="detail-label">Duration</span>
+                                    <span class="detail-value">2023 – 2027</span>
+                                </p>
+                                <p class="education-detail">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Gandhinagar, Gujarat</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="about-card focus-card">
+                            <h3 class="card-title">Focus Areas</h3>
+                            <div class="focus-items">
+                                <div class="focus-item">
+                                    <span class="bullet-prefix">&gt;</span>
+                                    <span>System Design &amp; Architecture</span>
+                                </div>
+                                <div class="focus-item">
+                                    <span class="bullet-prefix">&gt;</span>
+                                    <span>Serverless &amp; Cloud-Native</span>
+                                </div>
+                                <div class="focus-item">
+                                    <span class="bullet-prefix">&gt;</span>
+                                    <span>Distributed Backend Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-card dsa-card">
+                            <h3 class="card-title">Problem Solving</h3>
+                            <div class="dsa-links">
+                                <a href="https://leetcode.com/u/Hriday_Mulchandani/" target="_blank" rel="noopener noreferrer" class="dsa-link">
+                                    <img src="assets/images/icons/leetcode.svg" alt="LeetCode" class="dsa-icon">
+                                    <span>LeetCode — 200+ problems solved</span>
+                                    <i class="fas fa-external-link-alt dsa-link-icon"></i>
+                                </a>
+                                <a href="https://www.geeksforgeeks.org/profile/hridaymulcvxt7?tab=activity" target="_blank" rel="noopener noreferrer" class="dsa-link">
+                                    <img src="assets/images/icons/geeksforgeeks.svg" alt="GeeksforGeeks" class="dsa-icon">
+                                    <span>GeeksforGeeks — 100+ problems solved</span>
+                                    <i class="fas fa-external-link-alt dsa-link-icon"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== EXPERIENCE ======================== -->
+        <section id="experience" class="experience-section common-section">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-card">
+                    <div class="exp-card-header">
+                        <img src="assets/images/svgs/Quicko.svg" alt="Quicko" class="company-logo">
+                    </div>
+
+                    <div class="exp-details-grid">
+                        <div class="exp-detail-block">
+                            <span class="exp-detail-label">Company</span>
+                            <span class="exp-detail-value">Quicko</span>
+                            <span class="exp-detail-sub">Zerodha-backed</span>
+                        </div>
+                        <div class="exp-detail-block">
+                            <span class="exp-detail-label">Role</span>
+                            <span class="exp-detail-value exp-role">Full Stack Developer Intern</span>
+                        </div>
+                        <div class="exp-detail-block">
+                            <span class="exp-detail-label">Duration</span>
+                            <span class="exp-detail-value">May 2026 – July 2026</span>
+                        </div>
+                        <div class="exp-detail-block">
+                            <span class="exp-detail-label">Location</span>
+                            <span class="exp-detail-value">Ahmedabad, Gujarat</span>
+                        </div>
+                    </div>
+
+                    <ul class="exp-bullets">
+                        <li>
+                            <span class="bullet-prefix">&gt;</span>
+                            <span>Architected and shipped a serverless broker ingestion pipeline (Step Functions, Lambda, EventBridge, S3, DynamoDB) for 
+                                Wint Wealth, Zerodha, INDMoney, and a default template across capital gains, business & profession, and personal assets, 
+                                with each format parsed and converted independently, provisioned via Terraform and deployed through Jenkins CI/CD.</span>
+                        </li>
+                        <li>
+                            <span class="bullet-prefix">&gt;</span>
+                            <span>Profiled and fixed a validation bottleneck in a shared library invoked by AWS Lambda, replacing sequential date format 
+                                checks with shape detection and hash map lookups, improving throughput by 150%, from 12,000 to 30,000 settlements per 
+                                upload within the same memory and timeout limits.</span>
+                        </li>
+                        <li>
+                            <span class="bullet-prefix">&gt;</span>
+                            <span>Shipped 6 production releases and 3 hotfixes resolving live customer tickets in an Agile team with daily standups and 
+                                2 week sprints, gained hands-on understanding of capital gains and tax P&L, and decomposed a monolithic Step Function 
+                                into clearly scoped state machines for maintainability.</span>
+                        </li>
+                    </ul>
+
+                    <div class="exp-photo-gallery">
+                        <div class="exp-photo-main">
+                            <img src="assets/images/Internship/Hriday_Quicko.JPG" alt="Hriday at Quicko" class="exp-photo">
+                        </div>
+                        <div class="exp-photo-secondary">
+                            <img src="assets/images/Internship/Intern_Batch.jpeg" alt="Intern batch at Quicko" class="exp-photo">
+                        </div>
+                        <div class="exp-photo-secondary">
+                            <img src="assets/images/Internship/Quicko_Team.jpeg" alt="Quicko team" class="exp-photo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== SKILLS ======================== -->
+        <section id="skills" class="skills-section common-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <p class="category-label">// Programming Languages</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <p class="category-label">// Frameworks & Libraries</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Spring Boot</span>
+                            <span class="skill-tag">Spring Data JPA</span>
+                            <span class="skill-tag">Spring Security</span>
+                            <span class="skill-tag">Hibernate</span>
+                            <span class="skill-tag">Node</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">boto3</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Angular</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <p class="category-label">// Databases</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">DynamoDB</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <p class="category-label">// Tools & DevOps</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">REST APIs</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">JDBC</span>
+                            <span class="skill-tag">JWT</span>
+                            <span class="skill-tag">OAuth</span>
+                            <span class="skill-tag">RBAC</span>
+                            <span class="skill-tag">MFA</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">Jenkins</span>
+                            <span class="skill-tag">Postman</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <p class="category-label">// Cloud</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">EC2</span>
+                            <span class="skill-tag">S3</span>
+                            <span class="skill-tag">RDS</span>
+                            <span class="skill-tag">EventBridge</span>
+                            <span class="skill-tag">Step Functions</span>
+                            <span class="skill-tag">API Gateway</span>
+                            <span class="skill-tag">Lambda</span>
+                            <span class="skill-tag">Cognito</span>
+                            <span class="skill-tag">IAM</span>
+                            <span class="skill-tag">DynamoDB Streams</span>
+                            <span class="skill-tag">Oracle Cloud</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <p class="category-label">// Concepts</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">System Design</span>
+                            <span class="skill-tag">Microservices</span>
+                            <span class="skill-tag">Distributed Systems</span>
+                            <span class="skill-tag">Serverless Architecture</span>
+                            <span class="skill-tag">API Design</span>
+                            <span class="skill-tag">Cloud Architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== PROJECTS ======================== -->
+        <section id="projects" class="projects-section common-section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Featured #1 -->
+                    <div class="project-card-wrap">
+                        <span class="featured-star">★</span>
+                        <div class="project-card featured">
+                            <div class="project-image-wrapper">
+                                <img src="assets/images/projects/asteroid-alert.png" alt="Asteroid Alerting System" class="project-image">
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">🛰️ Asteroid Alerting System</h3>
+                                <p class="project-desc">Spring Boot service integrating NASA's NeoWs API to identify potentially hazardous
+                                asteroids, reduce large API responses to key fields, store alert records, and dispatch daily email
+                                notifications via scheduled jobs.</p>
+                                <div class="project-links">
+                                    <a href="https://github.com/HridayBuilds/Asteroid_Alerting" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                        <i class="fab fa-github"></i> View on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured #2 -->
+                    <div class="project-card-wrap">
+                        <span class="featured-star">★</span>
+                        <div class="project-card featured">
+                            <div class="project-image-wrapper">
+                                <img src="assets/images/projects/dine-in-order.jpg" alt="Dine-In Order API" class="project-image">
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">🍽️ Dine-In Order API</h3>
+                                <p class="project-desc">QR-based restaurant ordering backend where customers place table-specific orders
+                                while admins and kitchen staff manage menus and order flow through JWT-secured APIs, JPA, and
+                                AWS S3 for media storage.</p>
+                                <div class="project-links">
+                                    <a href="https://github.com/HridayBuilds/Dine-In-Order-API" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                        <i class="fab fa-github"></i> View on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured #3 -->
+                    <div class="project-card-wrap">
+                        <span class="featured-star">★</span>
+                        <div class="project-card featured">
+                            <div class="project-image-wrapper">
+                                <img src="assets/images/projects/notes-site.png" alt="Secure Notes Application" class="project-image">
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">🔐 Secure Notes Application</h3>
+                                <p class="project-desc">Full-stack secure notes app with Spring Boot backend and React frontend, featuring
+                                JWT authentication, role-based access control, audit logging, OAuth2 social login, and
+                                multi-factor authentication (MFA).</p>
+                                <div class="project-links">
+                                    <a href="https://github.com/HridayBuilds/Secure-Notes-App" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                        <i class="fab fa-github"></i> View on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project #4 -->
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/projects/fleet-flow-site.png" alt="Fleet Flow Application" class="project-image">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">🚚 Fleet Flow Application</h3>
+                            <p class="project-desc">Modular fleet and logistics management system replacing manual logbooks with a
+                            centralized, rule-based digital hub for optimizing delivery fleet operations, driver safety,
+                            and financial performance.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/HridayBuilds/Mission_ImCodeable_Fleet_Flow" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project #5 -->
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/images/projects/career-saarthi-site.png" alt="Career Saarthi Application" class="project-image">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">🎓 Career Saarthi App</h3>
+                            <p class="project-desc">AI-powered career platform built with React, Spring Boot, and FastAPI, delivering
+                            ML-based skill gap analysis and secure JWT/OAuth2-enabled backend orchestration.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/HridayBuilds/career-sarthi" target="_blank" rel="noopener noreferrer" class="project-btn">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="projects-more" id="projectsMore">
+                    <div class="projects-grid">
+
+                    </div>
+                </div>
+
+                <div class="projects-expand-wrap" style="display: none;">
+                    <button class="projects-expand-btn" id="projectsExpandBtn">
+                        <span class="btn-label">More Projects</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ======================== CERTIFICATIONS ======================== -->
+        <section id="certifications" class="certifications-section common-section">
+            <div class="container">
+                <h2 class="section-title">Certifications</h2>
+                <div class="certifications-grid">
+
+                    <div class="certification-card cert-aws">
+                        <img src="assets/images/certificates/aws-cert-photo.png" alt="AWS Certified Cloud Practitioner" class="cert-image">
+                        <h3 class="cert-name">AWS Certified Cloud Practitioner</h3>
+                        <p class="cert-organization">Amazon Web Services</p>
+                        <p class="cert-dates">Issued: February 2026</p>
+                        <div class="cert-credential">
+                            <span class="label">Credential ID:</span>
+                            <span class="id">677a26d739684d4d9cb696a7deffb449</span>
+                        </div>
+                        <a href="assets/docs/aws-cloud-practitioner.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
+                            View Certificate
+                        </a>
+                    </div>
+
+                    <div class="certification-card cert-oracle">
+                        <img src="assets/images/certificates/oracle-cert-photo.png" alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" class="cert-image">
+                        <h3 class="cert-name">Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3>
+                        <p class="cert-organization">Oracle</p>
+                        <p class="cert-dates">Issued: October 2025</p>
+                        <div class="cert-credential">
+                            <span class="label">Credential ID:</span>
+                            <span class="id">323348511OCI25FNDCFA</span>
+                        </div>
+                        <a href="assets/docs/oci-foundations.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
+                            View Certificate
+                        </a>
+                    </div>
+
+                    <div class="certification-card cert-nptel">
+                        <img src="assets/images/certificates/nptel-cert-photo.png" alt="Understanding Incubation and Entrepreneurship" class="cert-image">
+                        <h3 class="cert-name">Understanding Incubation and Entrepreneurship</h3>
+                        <p class="cert-organization">NPTEL</p>
+                        <p class="cert-dates">Issued: November 2025</p>
+                        <div class="cert-credential">
+                            <span class="label">Credential ID:</span>
+                            <span class="id">NPTEL25DE20S550600573</span>
+                        </div>
+                        <a href="assets/docs/nptel-entrepreneurship.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn">
+                            View Certificate
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CONTACT ======================== -->
+        <section id="contact" class="contact-section common-section">
+            <div class="container">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="contact-intro">Reach me through any of these channels.</p>
+                <div class="contact-links">
+                    <a href="https://github.com/HridayBuilds" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/hriday-mulchandani-249446188/" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1kpxbxsn9M25ztfBWH-MTApF34I_a3pjP/view?usp=share_link" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Resume</span>
+                    </a>
+                    <a href="mailto:hridaymulchandani21@gmail.com" class="contact-link-card">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-top-text">
+                <p>Backend engineer focused on scalable systems and cloud infrastructure.</p>
+            </div>
+            <div class="footer-bottom-row">
+                <p>@ Deployed by Hriday Mulchandani</p>
+                <a href="https://github.com/HridayBuilds" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Bottom Social Bar — floating pill -->
+    <div class="fixed-bottom-social-links">
+        <a href="https://github.com/HridayBuilds" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/hriday-mulchandani-249446188/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://drive.google.com/file/d/1kpxbxsn9M25ztfBWH-MTApF34I_a3pjP/view?usp=share_link" target="_blank" rel="noopener noreferrer" title="Resume">
+            <i class="fas fa-file-alt"></i>
+        </a>
+        <a href="mailto:hridaymulchandani21@gmail.com" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <!-- Certificate Preview Modal -->
+    <div class="cert-preview-modal" id="certPreviewModal">
+        <div class="cert-modal-overlay"></div>
+        <div class="cert-modal-content">
+            <button class="cert-modal-close" aria-label="Close preview">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="cert-modal-iframe-wrapper">
+                <iframe id="certPreviewIframe" src="" title="Certificate Preview"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
