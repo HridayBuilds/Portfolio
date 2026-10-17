@@ -775,12 +775,19 @@ button { font-family: var(--font); }
 }
 
 .project-card.featured {
+    border-color: var(--border);
     background: var(--surface);
+}
+.project-card.featured .project-image-wrapper {
+    border-bottom-color: var(--border);
 }
 .project-card.featured:hover {
     border-color: rgba(0,255,156,0.4);
     border-top-color: var(--accent);
     background: linear-gradient(160deg, rgba(0,255,156,0.04) 0%, var(--surface) 45%);
+}
+.project-card.featured:hover .project-image-wrapper {
+    border-bottom-color: rgba(0,255,156,0.28);
 }
 
 .project-image-wrapper {
@@ -850,6 +857,17 @@ button { font-family: var(--font); }
     color: var(--accent);
     border-color: var(--accent);
     background: rgba(0,255,156,0.1);
+}
+
+.project-links-stacked {
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-links-stacked .project-btn {
+    width: min(100%, 250px);
+    justify-content: center;
+    white-space: nowrap;
 }
 
 
