@@ -775,16 +775,12 @@ button { font-family: var(--font); }
 }
 
 .project-card.featured {
-    border-top: 2px solid rgba(0,255,156,0.5);
-    background: linear-gradient(160deg, rgba(0,255,156,0.04) 0%, var(--surface) 45%);
+    background: var(--surface);
 }
 .project-card.featured:hover {
     border-color: rgba(0,255,156,0.4);
     border-top-color: var(--accent);
-}
-
-.project-card.featured .project-image-wrapper {
-    border-bottom-color: rgba(0,255,156,0.28);
+    background: linear-gradient(160deg, rgba(0,255,156,0.04) 0%, var(--surface) 45%);
 }
 
 .project-image-wrapper {
@@ -832,6 +828,8 @@ button { font-family: var(--font); }
     margin-top: auto;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .project-btn {
@@ -853,6 +851,7 @@ button { font-family: var(--font); }
     border-color: var(--accent);
     background: rgba(0,255,156,0.1);
 }
+
 
 .project-image-placeholder {
     height: 182px;
